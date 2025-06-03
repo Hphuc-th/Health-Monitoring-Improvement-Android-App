@@ -33,6 +33,10 @@ android {
 }
 
 dependencies {
+    implementation ("androidx.media3:media3-exoplayer:1.3.1")
+    implementation ("androidx.media3:media3-common:1.3.1")
+    implementation ("com.squareup.okhttp3:okhttp:4.10.0")
+    implementation ("com.google.guava:guava:31.1-android")
     implementation ("com.jakewharton.threetenabp:threetenabp:1.4.4")
     implementation ("androidx.legacy:legacy-support-v4:1.0.0")
     implementation ("com.github.alamkanak:android-week-view:1.2.6")
@@ -55,6 +59,7 @@ dependencies {
     implementation ("com.google.android.gms:play-services-auth:21.0.0") // Google Sign-In
     implementation ("com.google.android.material:material:1.12.0")
     implementation("com.github.bumptech.glide:glide:4.16.0")
+    implementation(libs.firebase.crashlytics.buildtools)
     annotationProcessor("com.github.bumptech.glide:compiler:4.16.0")
     implementation(libs.appcompat)
     implementation(libs.material)
