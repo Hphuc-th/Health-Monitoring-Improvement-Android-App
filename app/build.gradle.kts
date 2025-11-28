@@ -33,6 +33,7 @@ android {
 }
 
 dependencies {
+    implementation ("androidx.appcompat:appcompat:1.6.1")
     implementation ("androidx.media3:media3-exoplayer:1.3.1")
     implementation ("androidx.media3:media3-common:1.3.1")
     implementation ("com.squareup.okhttp3:okhttp:4.10.0")

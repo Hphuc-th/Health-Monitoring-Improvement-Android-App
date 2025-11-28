@@ -87,7 +87,7 @@
 			android:background="@drawable/retangcle58">
 
 			<ImageView
-				android:id="@+id/r28lo4u3fyxpj"
+				android:id="@+id/ImagOfFront"
 				android:layout_width="match_parent"
 				android:layout_height="match_parent"
 				android:layout_margin="25dp"
@@ -105,7 +105,7 @@
 			android:background="@drawable/retangcle58">
 
 			<ImageView
-				android:id="@+id/rb2wawm0zecw"
+				android:id="@+id/ImagOfLeft"
 				android:layout_width="match_parent"
 				android:layout_height="match_parent"
 				android:layout_margin="25dp"
@@ -124,7 +124,7 @@
 			android:background="@drawable/retangcle58">
 
 			<ImageView
-				android:id="@+id/r7lb5e91w2qw"
+				android:id="@+id/ImagOfBack"
 				android:layout_width="match_parent"
 				android:layout_height="match_parent"
 				android:layout_margin="25dp"
@@ -142,7 +142,7 @@
 			android:background="@drawable/retangcle58">
 
 			<ImageView
-				android:id="@+id/rqch9rq3aays"
+				android:id="@+id/ImagOfRight"
 				android:layout_width="match_parent"
 				android:layout_height="match_parent"
 				android:layout_margin="25dp"

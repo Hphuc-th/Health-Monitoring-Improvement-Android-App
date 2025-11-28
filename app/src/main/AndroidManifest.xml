@@ -3,9 +3,13 @@
     xmlns:tools="http://schemas.android.com/tools" >
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-feature
         android:name="android.hardware.camera"
         android:required="false" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -16,8 +20,8 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Project"
         tools:targetApi="31" >
-
-        <activity android:name=".home"
+        <activity android:name=".AddWorkoutSchedule" />
+        <activity android:name=".Onboarding2"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -25,11 +29,27 @@
             </intent-filter>
 
         </activity>
-
-
-
+        <!-- Khai báo AlarmActivity -->
+        <activity
+            android:name=".AlarmActivity"
+            android:exported="true"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true"
+            android:theme="@style/Theme.AppCompat.NoActionBar.Fullscreen">
+        </activity>
+        <receiver
+            android:name=".AlarmReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.example.project.ALARM_BEDTIME" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.example.project.ALARM_GETUP" />
+            </intent-filter>
+        </receiver>
         <activity android:name=".register" />
         <activity android:name=".Register2" />
+
 
 
 

@@ -163,7 +163,7 @@ public class Register2 extends AppCompatActivity {
                     .update(updateData)
                     .addOnSuccessListener(unused -> {
                         Toast.makeText(this, "Cập nhật thành công!", Toast.LENGTH_SHORT).show();
-                        startActivity(new Intent(Register2.this, Register3_1.class));
+                        startActivity(new Intent(Register2.this, ChooseWorkOutType.class));
                         finish();
                     })
                     .addOnFailureListener(e -> {
